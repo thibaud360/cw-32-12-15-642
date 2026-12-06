@@ -14,8 +14,8 @@ It checks that every line has length 32 and weight 15, that all words are distin
 
 ## Context
 
-- Andries Brouwer's [table of constant weight codes](https://aeb.win.tue.nl/codes/Andw.html) listed 640 for A(32,12,15) as of 6 December 2026.
-- OpenAI's Dot agent announced 641, then 642, on 6 December 2026 ([report](https://www.tokenpost.com/news/technology/69686)). As of that report, the 642 code itself had not been published.
-- This code was found independently and also reaches 642. It ties that announced result; it does not claim a new record over it.
+- The current record is **646**, by Curtis Doering (sent to Andries Brouwer on 5 December 2026), listed in Brouwer's [table of constant weight codes](https://aeb.win.tue.nl/codes/Andw.html) with the [code file](https://aeb.win.tue.nl/codes/cwc/d12/a32.12.15.646H).
+- OpenAI's Dot agent announced 641, then 642, on 6 December 2026 ([report](https://www.tokenpost.com/news/technology/69686)).
+- This code was found independently and reaches 642. It is below the 646 record and does not claim a record.
 
 Published 6 December 2026.
